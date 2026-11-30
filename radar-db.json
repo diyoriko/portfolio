@@ -124,7 +124,7 @@
       "expanded_window": false,
       "star_velocity": "59★/24h",
       "added": "2026-11-26",
-      "stars": 91
+      "stars": 99
     },
     {
       "title": "Tegaki — Stroke-by-Stroke Handwriting Animation for Any Web Font",
@@ -157,7 +157,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-24",
-      "stars": 1228
+      "stars": 1239
     },
     {
       "title": "Framer Automations, Connectors, and Slack Agent",
@@ -286,7 +286,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-20",
-      "stars": 871
+      "stars": 873
     },
     {
       "title": "Spaceship — Real-Time LLM Interface Interaction Patterns",
@@ -303,7 +303,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-20",
-      "stars": 1141
+      "stars": 1144
     },
     {
       "title": "Agentic Journey Maps And Agentic Experience Design",
@@ -384,7 +384,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-17",
-      "stars": 1417
+      "stars": 1451
     },
     {
       "title": "AI's Role in the Creative Process",
@@ -498,7 +498,23 @@
       "expanded_window": false,
       "star_velocity": "1000★/7d",
       "added": "2026-11-11",
-      "stars": 3233
+      "stars": 3273
+    },
+    {
+      "title": "LottieFiles Creator MCP — Headless Animation Engine for AI Agents",
+      "url": "https://lottiefiles.com/creator-mcp",
+      "type": "tool",
+      "tag": "motion×ai",
+      "desc_ru": "Creator MCP от LottieFiles — движок анимации для AI-агентов: создавать и экспортировать Lottie без редактора.",
+      "desc_en": "LottieFiles Creator MCP gives AI agents a headless animation engine — build, preview, edit and export Lottie motion.",
+      "date": "2026-11-11",
+      "priority": 2,
+      "score": 7,
+      "reading_time": 4,
+      "difficulty": "intermediate",
+      "has_demo": true,
+      "expanded_window": false,
+      "added": "2026-11-30"
     },
     {
       "title": "Claude Interactive Connectors — Apps Open Inside Claude and Agents Edit Them Live",
@@ -548,7 +564,7 @@
       "expanded_window": false,
       "star_velocity": "490★/2d",
       "added": "2026-11-12",
-      "stars": 1649
+      "stars": 1658
     },
     {
       "title": "lot-map — Live Visual Map of Claude Code Agent Operations",
@@ -565,7 +581,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-16",
-      "stars": 1208
+      "stars": 1219
     },
     {
       "title": "Native Modal and Popover Elements in Webflow",
@@ -616,6 +632,22 @@
       "added": "2026-11-28"
     },
     {
+      "title": "Lottie AI — Describe Motion, Get Shippable Vector Animation",
+      "url": "https://lottie.ai",
+      "type": "tool",
+      "tag": "motion×ai",
+      "desc_ru": "Описываешь нужную анимацию — получаешь готовый векторный код с взаимодействиями, который можно сразу шипить.",
+      "desc_en": "Describe the motion you want and get a vector, code-based animation with interactions you can ship.",
+      "date": "2026-11-10",
+      "priority": 1,
+      "score": 7,
+      "reading_time": 3,
+      "difficulty": "beginner",
+      "has_demo": true,
+      "expanded_window": false,
+      "added": "2026-11-30"
+    },
+    {
       "title": "craft — Design Engineering Skills for Claude Code and Coding Agents",
       "url": "https://github.com/gustavo-fior/craft",
       "type": "skill",
@@ -630,7 +662,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-09",
-      "stars": 452
+      "stars": 453
     },
     {
       "title": "6 Easy Ways to Use the Figma Agent Right Now",
@@ -663,7 +695,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-12",
-      "stars": 531
+      "stars": 536
     },
     {
       "title": "Everyone Is Building AI Agents. Who's Designing the Stop Button?",
@@ -728,7 +760,7 @@
       "has_demo": true,
       "expanded_window": true,
       "added": "2026-11-15",
-      "stars": 273
+      "stars": 274
     },
     {
       "title": "Workflow Lab: Test Ideas with Code Layers and the Figma Agent",
@@ -761,7 +793,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-07",
-      "stars": 2995
+      "stars": 3004
     },
     {
       "title": "oil-ui — Multi-Direction UI Design Skill with Real Screenshot Comparison",
@@ -778,7 +810,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-15",
-      "stars": 4086
+      "stars": 4124
     },
     {
       "title": "pixelfx — 244 Pixel Art Effects with Claude Code Skill",
@@ -795,7 +827,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-03",
-      "stars": 9843
+      "stars": 10145
     },
     {
       "title": "Jelly UI — Soft-Body Physics Web Components with WCAG AA",
@@ -828,7 +860,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-04",
-      "stars": 1299
+      "stars": 1303
     },
     {
       "title": "Framer Convert Update — Agents Create and Analyze A/B Tests, Funnels, and Country Triggers",
@@ -926,7 +958,7 @@
       "expanded_window": false,
       "star_velocity": "~409★/7d",
       "added": "2026-11-04",
-      "stars": 4393
+      "stars": 4468
     },
     {
       "title": "bama — Build Any Mac App: 21-Skill System with Liquid Glass Design",
@@ -944,7 +976,7 @@
       "expanded_window": false,
       "star_velocity": "~677★/7d",
       "added": "2026-11-04",
-      "stars": 2005
+      "stars": 2006
     },
     {
       "title": "claude-animated-shorts — Viral Animated Story Shorts Skill for Claude Code",
@@ -961,7 +993,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-05",
-      "stars": 5503
+      "stars": 5665
     },
     {
       "title": "The TL;DR on Figma Weave",
@@ -995,7 +1027,7 @@
       "expanded_window": false,
       "star_velocity": "1200★/5d",
       "added": "2026-11-05",
-      "stars": 2780
+      "stars": 2899
     },
     {
       "title": "Stageshow — Skill for Polished AI-Generated Product Demo UIs",
@@ -1029,7 +1061,7 @@
       "expanded_window": false,
       "star_velocity": "~1900★/7d",
       "added": "2026-10-31",
-      "stars": 27740
+      "stars": 27853
     },
     {
       "title": "claude-skill by MotionSites — Cinematic Landing Page Skill for Claude",
@@ -1046,7 +1078,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-29",
-      "stars": 2704
+      "stars": 2741
     },
     {
       "title": "digital-human-koubo — AI Talking-Head Video Generator from a Single Photo",
@@ -1063,7 +1095,7 @@
       "has_demo": false,
       "expanded_window": true,
       "added": "2026-10-29",
-      "stars": 2273
+      "stars": 2285
     },
     {
       "title": "How We're Training a Figma-Fluent Editing Model",
@@ -1097,7 +1129,7 @@
       "expanded_window": false,
       "star_velocity": "2450★/3d",
       "added": "2026-11-01",
-      "stars": 23347
+      "stars": 23926
     },
     {
       "title": "The State Of AI In Design Systems 2026",
@@ -1162,7 +1194,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-26",
-      "stars": 16911
+      "stars": 16976
     },
     {
       "title": "dimensional-drawing — Apple-Style Dimensional Spec Sheets for UI Components",
@@ -1179,7 +1211,7 @@
       "desc_en": "Claude Code skill generates Apple-style dimensional spec sheets for UI components — paddings, corner radii, layers annotated with variables — plus a cinematic animation companion skill.",
       "desc_ru": "Скилл для Claude Code создаёт технические чертежи компонентов в стиле Apple с переменными и размерами, плюс кинематографическая анимация.",
       "added": "2026-10-28",
-      "stars": 2296
+      "stars": 2298
     },
     {
       "title": "The Software Factory Forgot About Design",
@@ -1261,7 +1293,7 @@
       "expanded_window": false,
       "star_velocity": "1800★/3d",
       "added": "2026-10-25",
-      "stars": 3176
+      "stars": 3192
     },
     {
       "title": "Canva Craft — First In-House AI Image Model with Two-Stage Layout Planning",
@@ -1390,7 +1422,7 @@
       "desc_en": "LottieFiles' official skill teaches AI agents timing, easing, choreography, and Disney principles across CSS, Framer Motion, GSAP, and Lottie.",
       "desc_ru": "Официальный скилл LottieFiles обучает AI-агентов таймингу, easing и хореографии — для CSS, Framer Motion, GSAP и Lottie.",
       "added": "2026-10-28",
-      "stars": 3867
+      "stars": 3941
     },
     {
       "title": "Jitter MCP — Create and Edit Motion Design Files from Claude, ChatGPT, and Notion",
@@ -1568,7 +1600,7 @@
       "expanded_window": false,
       "star_velocity": "1.9k★/7d",
       "added": "2026-10-18",
-      "stars": 2198
+      "stars": 2199
     },
     {
       "title": "38 Things We've Learned About Building AI Products",
@@ -1729,7 +1761,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-12",
-      "stars": 29712
+      "stars": 29865
     },
     {
       "title": "How to lighten design system upkeep with the Figma agent",
@@ -1859,7 +1891,7 @@
       "expanded_window": false,
       "star_velocity": "350★/7d",
       "added": "2026-10-10",
-      "stars": 10946
+      "stars": 11029
     },
     {
       "title": "Agents Don't Need Memory. They Need Documentation.",
@@ -1892,7 +1924,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-03",
-      "stars": 61074
+      "stars": 61390
     },
     {
       "title": "Workflow Lab: From Design System to Campaign in Figma Weave",
@@ -1925,7 +1957,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-05",
-      "stars": 5213
+      "stars": 5246
     },
     {
       "title": "taste-skill by Leonxlnx — Anti-Slop Frontend Framework with Three Tunable Design Dials",
@@ -1942,7 +1974,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-06",
-      "stars": 122815
+      "stars": 123430
     },
     {
       "title": "hallmark — Anti-AI-Slop Design Skill with 57 Slop-Test Gates and 21 Themed UI Options",
@@ -1959,7 +1991,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-06",
-      "stars": 62717
+      "stars": 63357
     },
     {
       "title": "a11y-toolkit — 31 MCP Tools for WCAG 2.2 in Claude Code and Cursor",
@@ -1976,7 +2008,7 @@
       "has_demo": true,
       "expanded_window": true,
       "added": "2026-10-18",
-      "stars": 24
+      "stars": 25
     },
     {
       "title": "mobile-agent-testers — AI Agents for iOS and Android Accessibility and UI Testing",
@@ -1993,7 +2025,7 @@
       "has_demo": true,
       "expanded_window": true,
       "added": "2026-11-26",
-      "stars": 2767
+      "stars": 2907
     },
     {
       "title": "onetake — Continuous-Motion Product Video Skill for Claude Code",
@@ -2010,7 +2042,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-30",
-      "stars": 4571
+      "stars": 4594
     },
     {
       "title": "Agentic Translation in Webflow Localize",
@@ -2060,7 +2092,7 @@
       "expanded_window": false,
       "star_velocity": "730★/7d",
       "added": "2026-10-01",
-      "stars": 1084
+      "stars": 1083
     },
     {
       "title": "logo-design-skill — Comprehensive Logo Design Skill for Claude, Codex and Gemini CLI",
@@ -2078,7 +2110,7 @@
       "expanded_window": false,
       "star_velocity": "900★/5d",
       "added": "2026-10-01",
-      "stars": 8053
+      "stars": 8162
     },
     {
       "title": "motion-video-kit — Professional Business Film Skill for Claude Code with GSAP and Three.js",
@@ -2096,7 +2128,7 @@
       "expanded_window": false,
       "star_velocity": "270★/7d",
       "added": "2026-10-02",
-      "stars": 1479
+      "stars": 1480
     },
     {
       "title": "reelmimic — Multi-Agent Tool That Clones Any Video's Visual Style",
@@ -2113,7 +2145,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-04",
-      "stars": 1993
+      "stars": 2000
     },
     {
       "title": "Blume — Zero-Config Docs Framework for Humans and Agents",
@@ -2178,7 +2210,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-23",
-      "stars": 1096
+      "stars": 1102
     },
     {
       "title": "golive-skill — Deploy Agent-Built Products with Hosting, Database, Domain and Payments",
@@ -2195,7 +2227,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-26",
-      "stars": 1620
+      "stars": 1629
     },
     {
       "title": "I Gave My Website a Boss Fight",
@@ -2293,7 +2325,7 @@
       "expanded_window": false,
       "star_velocity": "80★/24h",
       "added": "2026-09-19",
-      "stars": 984
+      "stars": 987
     },
     {
       "title": "Compositor — Free Open-Source Photoshop Alternative for Mac",
@@ -2311,7 +2343,7 @@
       "expanded_window": false,
       "star_velocity": "1300★/24h",
       "added": "2026-09-21",
-      "stars": 18933
+      "stars": 18955
     },
     {
       "title": "The 3 Roles of Context for AI Agents",
@@ -2393,7 +2425,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-18",
-      "stars": 1434
+      "stars": 1432
     },
     {
       "title": "Anatomy of AI Input",
@@ -2427,7 +2459,7 @@
       "expanded_window": false,
       "star_velocity": "440★/7d",
       "added": "2026-09-17",
-      "stars": 1547
+      "stars": 1567
     },
     {
       "title": "DialKit — Live UI Parameter Editor for Design Engineers",
@@ -2476,7 +2508,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-13",
-      "stars": 4003
+      "stars": 4058
     },
     {
       "title": "Why Design System Documentation Goes Out of Date",
@@ -2590,7 +2622,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-13",
-      "stars": 3721
+      "stars": 3742
     },
     {
       "title": "How to Connect Your Design System to Claude Code, Cursor, Codex and VS Code",
@@ -2623,7 +2655,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-08",
-      "stars": 92368
+      "stars": 93089
     },
     {
       "title": "M3E Canvas — Sketch Material 3 UIs and Copy AI Coding Prompts",
@@ -2641,7 +2673,7 @@
       "expanded_window": false,
       "star_velocity": "~3300★/7d",
       "added": "2026-09-06",
-      "stars": 10977
+      "stars": 10993
     },
     {
       "title": "camera-to-blender — Phone Photo to 3D Model Auto-Imported into Blender",
@@ -2708,7 +2740,7 @@
       "expanded_window": false,
       "star_velocity": "~250★/7d",
       "added": "2026-09-09",
-      "stars": 2156
+      "stars": 2157
     },
     {
       "title": "Agent-Ready Design Systems Index — 37 Systems Scored Against 5 Signals",
@@ -2741,7 +2773,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-03",
-      "stars": 595
+      "stars": 596
     },
     {
       "title": "guizang-yingzao-skill — Chinese Architecture Photo to Editorial Poster Skill",
@@ -2936,7 +2968,7 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-09-06",
-      "stars": 377
+      "stars": 378
     },
     {
       "title": "shots — AI App Store Screenshot Skill Using GPT Image 2 for Claude Code",
