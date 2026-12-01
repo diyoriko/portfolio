@@ -6,7 +6,15 @@
   <description>Design × AI feed</description>
   <language>en</language>
   <atom:link href="https://diyor.design/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 14:22:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 21:56:32 +0000</lastBuildDate>
+  <item>
+    <title>Framer Agents: Design Controls</title>
+    <link>https://www.framer.com/updates/agents-design-controls</link>
+    <description>Framer Agent now shows interactive design controls in chat — adjust spacing, colors, fonts, and shadows without leaving the conversation.</description>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <guid>https://www.framer.com/updates/agents-design-controls</guid>
+    <category>Tools</category>
+  </item>
   <item>
     <title>DESIGN.md VS Code Extension — Linting, Autocomplete, and Preview for Design Token Files</title>
     <link>https://christianoliff.com/blog/design-md-vs-code-extension/</link>
@@ -158,14 +166,6 @@
     <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
     <guid>https://github.com/JDhruv14/line-art-animation</guid>
     <category>Skills &amp; Plugins</category>
-  </item>
-  <item>
-    <title>AI's Role in the Creative Process</title>
-    <link>https://www.figma.com/blog/ai-role-in-the-creative-process/</link>
-    <description>Figma Weave co-founder: delegate repetitive labor to AI, retain the thinking — a framework for creative direction.</description>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <guid>https://www.figma.com/blog/ai-role-in-the-creative-process/</guid>
-    <category>Process</category>
   </item>
 </channel>
 </rss>
