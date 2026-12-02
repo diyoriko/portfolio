@@ -1,20 +1,16 @@
 name: Radar Agent
 
+# Daily: a script collects candidates, the model picks 0 to 3 of them, the finds go to radar-db.json.
+# Nothing is posted from here. The owner's weekly run chooses at most three and posts those.
 on:
   schedule:
-    # 06:30 MSK (UTC+3) = 03:30 UTC daily
     - cron: '30 3 * * *'
   workflow_dispatch:
     inputs:
-      mode:
-        description: 'Run mode'
-        required: false
-        default: 'auto'
-        type: choice
-        options:
-          - auto
-          - full
-          - scout-only
+      write:
+        description: 'Save the finds (off = test run)'
+        type: boolean
+        default: true
 
 concurrency:
   group: radar
@@ -23,50 +19,40 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 25
     permissions:
       contents: write
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Install Claude CLI
-        # Pinned: auto-latest let a new CLI surface the Workflow/Agent tools,
-        # which the scout tried to use and stalled on (silent 2026-05-29..06-01).
-        # Bump deliberately after testing, not silently. See PR #52/#54.
-        run: npm install -g @anthropic-ai/claude-code@2.1.159
+        # Pinned: a newer CLI once brought new tools and the run stalled without an error (2026-05-29 to 06-01).
+        # Bump it by hand, after a test run with write off.
+        run: npm install -g @anthropic-ai/claude-code@2.1.334
 
-      - name: Run Radar
+      - name: Self-test
+        run: python3 -I agents/radar/radar.py --selftest
+
+      - name: Collect and judge
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          RADAR_BOT_TOKEN: ${{ secrets.RADAR_BOT_TOKEN }}
-          # No NOTIFY_BOT_TOKEN: the owner's bot no longer gets a copy of every run (2026-12-03).
-          # run.sh skips its three admin messages without it. A failed run is still red here
-          # and misses its healthchecks.io ping; the channel posts are not affected.
-          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
-          ADMIN_TELEGRAM_ID: '85013206'
-          RADAR_CHANNEL_ID: '@diyoriko_radar'
-          GITHUB_REF_NAME: ${{ github.ref_name }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NO_WRITE: ${{ github.event_name == 'workflow_dispatch' && !inputs.write }}
         run: |
-          chmod +x agents/radar/*.sh
-          bash agents/radar/run.sh "${{ inputs.mode || 'auto' }}"
+          if [ "$NO_WRITE" = "true" ]; then python3 -I agents/radar/radar.py --no-write; else python3 -I agents/radar/radar.py; fi
 
-      - name: Upload stream log if failed
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: radar-debug-${{ github.run_id }}
-          path: |
-            /tmp/tmp.*.stream.jsonl
-            agents/radar/reports/*-stream-debug.jsonl
-          retention-days: 7
-          if-no-files-found: ignore
+      - name: Save
+        if: github.event_name == 'schedule' || inputs.write
+        run: |
+          git config user.name "Radar Bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add radar-db.json agents/radar/state.json agents/radar/stats.json
+          git commit -m "radar: daily run $(date -u +%F)"
+          git pull --rebase
+          git push
+          curl -fsS --retry 3 https://hc-ping.com/53ea74f6-fdf1-4320-ba06-dc81a0c82d23 >/dev/null || true
