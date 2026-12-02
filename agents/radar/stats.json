@@ -1,0 +1,35 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-02",
+      "candidates": 60,
+      "finds": [
+        "figma-releases",
+        "uxdesign"
+      ],
+      "per_source": {
+        "figma-blog": 2,
+        "figma-releases": 2,
+        "claude-code": 2,
+        "tokens-studio": 1,
+        "smashing": 2,
+        "uxdesign": 10,
+        "css-tricks": 2,
+        "sidebar": 7,
+        "heydesigner": 3,
+        "webflow": 1,
+        "nngroup": 2,
+        "codrops": 4,
+        "comeau": 1,
+        "webaim": 1,
+        "producthunt-design": 1,
+        "github": 86,
+        "hn": 3
+      },
+      "failed": [],
+      "cost_usd": 0.065,
+      "turns": 5,
+      "seconds": 12
+    }
+  ]
+}

@@ -93,6 +93,32 @@
       "added": "2026-12-01"
     },
     {
+      "title": "Figma: publish templates and skills to a workspace (Enterprise)",
+      "url": "https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace",
+      "type": "tool",
+      "tag": "figma×ai",
+      "desc_ru": "Кастомные skills и шаблоны Figma Make можно публиковать на уровне workspace, а не только команды или организации (Enterprise).",
+      "desc_en": "Custom Figma skills and Make templates can now be published at workspace level, not only team or organization (Enterprise).",
+      "date": "2026-11-30",
+      "priority": 2,
+      "score": 5,
+      "source": "figma-releases",
+      "added": "2026-12-02"
+    },
+    {
+      "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+      "type": "article",
+      "tag": "design + code",
+      "desc_ru": "Автор показывает свой процесс, который сокращает объём кода и токенов Claude в продуктовом дизайне; страница не открылась.",
+      "desc_en": "The author shares a process that cuts Claude's code and tokens in product design work; the page did not open, so this is unchecked.",
+      "date": "2026-11-28",
+      "priority": 2,
+      "score": 5,
+      "source": "uxdesign",
+      "added": "2026-12-02"
+    },
+    {
       "title": "DESIGN.md VS Code Extension — Linting, Autocomplete, and Preview for Design Token Files",
       "url": "https://christianoliff.com/blog/design-md-vs-code-extension/",
       "type": "tool",
