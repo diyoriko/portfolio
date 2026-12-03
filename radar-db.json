@@ -1222,6 +1222,20 @@
       "added": "2026-10-30"
     },
     {
+      "title": "unslop-ui: agent skill that removes AI tells from UI copy, charts and dashboards",
+      "url": "https://github.com/felipebasurto/unslop-ui",
+      "type": "skill",
+      "tag": "skills",
+      "desc_ru": "Одной командой убирает из интерфейсных текстов эйбрау, декоративную нумерацию, подсказки-«ботсплейнинг» и бейджи без состояния.",
+      "desc_en": "Run one command to strip eyebrows, decorative numbering, botsplaining and stateless badges from interface copy.",
+      "date": "2026-10-27",
+      "priority": 2,
+      "score": 6,
+      "source": "github",
+      "added": "2026-12-03",
+      "stars": 1075
+    },
+    {
       "title": "Building an AI-ready design system library: Code → Figma with MCP",
       "url": "https://uxdesign.cc/building-an-ai-ready-design-system-library-code-figma-with-mcp-ec5d9e8c90d2",
       "type": "article",
@@ -1286,6 +1300,20 @@
       "has_demo": false,
       "expanded_window": false,
       "added": "2026-10-30"
+    },
+    {
+      "title": "renderlint: browser-based linter for rendered UI with a Claude Code hook",
+      "url": "https://github.com/ngocanhnckh/renderlint",
+      "type": "tool",
+      "tag": "design + code",
+      "desc_ru": "Проверяет отрисованный интерфейс по 63 правилам (переполнение, контраст, наложения, фокус) и подключается хуком Claude Code.",
+      "desc_en": "Run 63 checks on the rendered app (overflow, contrast, overlaps, focus, tap targets) and fail the build via a Claude Code hook.",
+      "date": "2026-10-25",
+      "priority": 2,
+      "score": 7,
+      "source": "github",
+      "added": "2026-12-03",
+      "stars": 815
     },
     {
       "title": "How to Put Your Design System to Work with the Figma Agent",
@@ -2945,6 +2973,20 @@
       "has_demo": true,
       "expanded_window": true,
       "added": "2026-09-28"
+    },
+    {
+      "title": "shadcn-ui/lint: ESLint/Oxlint rules that keep agents inside your Tailwind design system",
+      "url": "https://github.com/shadcn-ui/lint",
+      "type": "tool",
+      "tag": "design systems",
+      "desc_ru": "Блокирует сырые цвета, произвольные значения и переопределение компонентов в коде агента и подсказывает токены из вашей темы.",
+      "desc_en": "Block raw colors, arbitrary values and restyled components in agent-written code, with fix hints pointing to your theme.",
+      "date": "2026-09-02",
+      "priority": 1,
+      "score": 8,
+      "source": "github",
+      "added": "2026-12-03",
+      "stars": 3816
     },
     {
       "title": "refactoring-ui-skill — Refactoring UI Principles as a Claude Code Skill",

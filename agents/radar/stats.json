@@ -30,6 +30,24 @@
       "cost_usd": 0.065,
       "turns": 5,
       "seconds": 12
+    },
+    {
+      "date": "2026-12-03",
+      "candidates": 60,
+      "finds": [
+        "github",
+        "github",
+        "github"
+      ],
+      "per_source": {
+        "claude-code": 1,
+        "uxdesign": 2,
+        "github": 69
+      },
+      "failed": [],
+      "cost_usd": 0.089,
+      "turns": 5,
+      "seconds": 15
     }
   ]
 }
