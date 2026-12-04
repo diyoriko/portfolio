@@ -77,6 +77,19 @@
   },
   "items": [
     {
+      "title": "Figma: How to prevent drift in your design system when agents generate code",
+      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "type": "article",
+      "tag": "design systems",
+      "desc_ru": "Пошаговая проверка привязок токенов, Code Connect и lint-правил, чтобы агент использовал компоненты, а не копии.",
+      "desc_en": "Steps to check token bindings, use Code Connect and add lint rules so agents reuse your components, not near-copies.",
+      "date": "2026-12-03",
+      "priority": 1,
+      "score": 8,
+      "source": "figma-blog",
+      "added": "2026-12-04"
+    },
+    {
       "title": "Framer Agents: Design Controls",
       "url": "https://www.framer.com/updates/agents-design-controls",
       "type": "tool",
@@ -3283,6 +3296,20 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-08-29"
+    },
+    {
+      "title": "open-design-system-bench: benchmark that grades coding agents on your React component library",
+      "url": "https://github.com/christophhdesign/open-design-system-bench",
+      "type": "tool",
+      "tag": "design systems",
+      "desc_ru": "Запустите агентов на своей React-библиотеке и узнайте, как AGENTS.md и skills влияют на соблюдение дизайн-системы.",
+      "desc_en": "Run coding agents against your React library and measure how AGENTS.md and skills change design system compliance.",
+      "date": "2026-08-26",
+      "priority": 2,
+      "score": 7,
+      "source": "github",
+      "added": "2026-12-04",
+      "stars": 111
     },
     {
       "title": "scroll-craft — Premium Scroll-Driven Website Skill for Claude Code",

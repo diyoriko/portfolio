@@ -48,6 +48,30 @@
       "cost_usd": 0.089,
       "turns": 5,
       "seconds": 15
+    },
+    {
+      "date": "2026-12-04",
+      "candidates": 29,
+      "finds": [
+        "figma-blog",
+        "github"
+      ],
+      "per_source": {
+        "figma-blog": 1,
+        "figma-releases": 1,
+        "claude-code": 1,
+        "uxdesign": 2,
+        "css-tricks": 1,
+        "sidebar": 6,
+        "heydesigner": 1,
+        "webflow": 1,
+        "claude-resources": 1,
+        "github": 14
+      },
+      "failed": [],
+      "cost_usd": 0.064,
+      "turns": 5,
+      "seconds": 18
     }
   ]
 }
