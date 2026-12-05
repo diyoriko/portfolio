@@ -72,6 +72,28 @@
       "cost_usd": 0.064,
       "turns": 5,
       "seconds": 18
+    },
+    {
+      "date": "2026-12-05",
+      "candidates": 12,
+      "finds": [
+        "motion-dev"
+      ],
+      "per_source": {
+        "figma-releases": 1,
+        "claude-code": 1,
+        "uxdesign": 2,
+        "heydesigner": 1,
+        "motion-dev": 1,
+        "nngroup": 2,
+        "codrops": 1,
+        "github": 2,
+        "hn": 1
+      },
+      "failed": [],
+      "cost_usd": 0.059,
+      "turns": 6,
+      "seconds": 19
     }
   ]
 }

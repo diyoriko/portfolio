@@ -77,6 +77,19 @@
   },
   "items": [
     {
+      "title": "Motion Performance Lab: findings on CSS vs JS animation performance, plus Performance Doctor skill",
+      "url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
+      "type": "research",
+      "tag": "motion×ai",
+      "desc_ru": "Бенчмарки показывают, когда CSS-анимации быстрее JS, а навык Performance Doctor оценивает производительность ваших анимаций.",
+      "desc_en": "Benchmarks show when CSS transforms beat JS animation, and a Performance Doctor agent skill rates your animations.",
+      "date": "2026-12-04",
+      "priority": 2,
+      "score": 7,
+      "source": "motion-dev",
+      "added": "2026-12-05"
+    },
+    {
       "title": "Figma: How to prevent drift in your design system when agents generate code",
       "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
       "type": "article",
