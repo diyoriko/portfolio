@@ -94,6 +94,20 @@
       "cost_usd": 0.059,
       "turns": 6,
       "seconds": 19
+    },
+    {
+      "date": "2026-12-06",
+      "candidates": 5,
+      "finds": [],
+      "per_source": {
+        "codrops": 2,
+        "github": 2,
+        "hn": 1
+      },
+      "failed": [],
+      "cost_usd": 0.031,
+      "turns": 3,
+      "seconds": 10
     }
   ]
 }
