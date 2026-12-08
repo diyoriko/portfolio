@@ -77,6 +77,32 @@
   },
   "items": [
     {
+      "title": "How To Make Your Design System Documentation AI-Ready (Smashing, ~1,000 agent runs)",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "type": "research",
+      "tag": "design systems",
+      "desc_ru": "Можно проверить доку дизайн-системы по шести шагам и закрыть пробелы: пропсы как данные, сила правил, запрещённые комбинации, клавиши.",
+      "desc_en": "Run a six-step check on your docs and fill the gaps agents hit: props as data, rule strength, invalid combinations, key names.",
+      "date": "2026-12-08",
+      "priority": 1,
+      "score": 8,
+      "source": "smashing",
+      "added": "2026-12-08"
+    },
+    {
+      "title": "CSS migration using AI: CSS Modules to StyleX, with spec and cost figures",
+      "url": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
+      "type": "article",
+      "tag": "design + code",
+      "desc_ru": "Можно взять готовый план миграции CSS агентами: спецификация, волны PR, визуальные тесты и заметки передачи контекста.",
+      "desc_en": "Copy a wave-based agent migration plan with a spec, visual regression checks and handoff notes, for a 794-file move.",
+      "date": "2026-12-08",
+      "priority": 2,
+      "score": 6,
+      "source": "sidebar",
+      "added": "2026-12-08"
+    },
+    {
       "title": "Motion Performance Lab: findings on CSS vs JS animation performance, plus Performance Doctor skill",
       "url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
       "type": "research",

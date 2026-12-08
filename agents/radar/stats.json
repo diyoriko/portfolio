@@ -125,6 +125,31 @@
       "cost_usd": 0.038,
       "turns": 5,
       "seconds": 12
+    },
+    {
+      "date": "2026-12-08",
+      "candidates": 21,
+      "finds": [
+        "smashing",
+        "sidebar"
+      ],
+      "per_source": {
+        "claude-code": 1,
+        "smashing": 1,
+        "uxdesign": 6,
+        "css-tricks": 1,
+        "sidebar": 2,
+        "heydesigner": 1,
+        "nngroup": 1,
+        "producthunt-design": 2,
+        "claude-resources": 2,
+        "supernova": 3,
+        "hn": 1
+      },
+      "failed": [],
+      "cost_usd": 0.068,
+      "turns": 6,
+      "seconds": 23
     }
   ]
 }
