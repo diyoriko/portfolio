@@ -150,6 +150,32 @@
       "cost_usd": 0.068,
       "turns": 6,
       "seconds": 23
+    },
+    {
+      "date": "2026-12-09",
+      "candidates": 16,
+      "finds": [
+        "producthunt-design"
+      ],
+      "per_source": {
+        "figma-blog": 1,
+        "claude-code": 1,
+        "smashing": 1,
+        "uxdesign": 1,
+        "sidebar": 3,
+        "heydesigner": 1,
+        "automattic": 1,
+        "producthunt-design": 2,
+        "claude-resources": 3,
+        "github": 1,
+        "hn": 1
+      },
+      "failed": [
+        "css-tricks"
+      ],
+      "cost_usd": 0.043,
+      "turns": 4,
+      "seconds": 13
     }
   ]
 }

@@ -103,6 +103,19 @@
       "added": "2026-12-08"
     },
     {
+      "title": "Doan: open-source Mac app for designing screens with a coding agent before code",
+      "url": "https://www.producthunt.com/products/doan",
+      "type": "tool",
+      "tag": "design + code",
+      "desc_ru": "Агент рисует экраны как HTML-холст в репозитории с вашими токенами, вы правите кликом по фрейму, затем он пишет код.",
+      "desc_en": "The agent draws screens as HTML canvases in your repo using your tokens; you refine by clicking frames, then it builds.",
+      "date": "2026-12-08",
+      "priority": 2,
+      "score": 7,
+      "source": "producthunt-design",
+      "added": "2026-12-09"
+    },
+    {
       "title": "Motion Performance Lab: findings on CSS vs JS animation performance, plus Performance Doctor skill",
       "url": "https://motion.dev/magazine/surprising-findings-of-motion-performance-lab",
       "type": "research",
