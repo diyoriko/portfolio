@@ -6,7 +6,8 @@
     python3 -I agents/radar/radar.py --no-write collect and judge, nothing written
     python3 -I agents/radar/radar.py --selftest
 
-Runs once a day in GitHub Actions. It posts nothing: the owner's weekly run picks at most three finds and posts those.
+Runs once a day in GitHub Actions. Every find scored POST_MIN or more goes to the Telegram channel the same day,
+when RADAR_BOT_TOKEN is set. The owner's weekly run still picks at most three finds for "Попробовать" and does not post them again.
 The model gets a numbered list and answers with numbers, so it cannot add a link that the script did not collect.
 Exit 1 when fewer than 60% of the sources answered or the model gave no valid answer: the run is red and healthchecks.io gets no ping.
 """
@@ -34,6 +35,10 @@ WINDOW_DAYS = 4          # a feed item is new for four days, so one failed run l
 KEEP_DAYS = 150          # how long state.json remembers what was shown
 MAX_CANDIDATES = 60
 MAX_PICKS = 3
+POST_MIN = 7             # finds scored this or more go to the channel on the day they are found (about one a day)
+POST_SINCE = "2026-12-12"  # older finds are never posted: no burst of the backlog on the first run
+POST_RETRY_DAYS = 3      # a find whose post failed is tried again by the next runs for this many days
+CHANNEL = "@diyoriko_radar"
 
 FEEDS = {
     "figma-blog": "https://www.figma.com/blog/feed/atom.xml",
@@ -266,7 +271,7 @@ def judge(cands):
            "--max-turns", MAX_TURNS, "--permission-mode", "dontAsk", "--tools", "WebFetch", "--allowedTools", "WebFetch",
            "--setting-sources", "", "--strict-mcp-config"]
     with tempfile.TemporaryDirectory() as cwd:
-        env = {k: v for k, v in os.environ.items() if k != "GITHUB_TOKEN"}      # the model reads untrusted pages: no write token near it
+        env = {k: v for k, v in os.environ.items() if k not in ("GITHUB_TOKEN", "RADAR_BOT_TOKEN")}  # the model reads untrusted pages: no token near it
         r = subprocess.run(cmd, input=prompt_for(cands), capture_output=True, text=True, timeout=TIMEOUT_S, cwd=cwd, env=env)
     try:
         ans = json.loads(r.stdout)
@@ -314,6 +319,35 @@ def remember(state, cands):
     state["seen"] = {k: v for k, v in state["seen"].items() if v["d"] >= cut or v.get("s") in PAGES}
 
 
+def to_post(items):
+    """Finds that go to the channel now: scored POST_MIN or more, not posted yet, found in the last POST_RETRY_DAYS days."""
+    cut = max(POST_SINCE, (date.today() - timedelta(days=POST_RETRY_DAYS)).isoformat())
+    return [i for i in items if (i.get("score") or 0) >= POST_MIN and not i.get("posted") and i.get("source") and (i.get("added") or "") >= cut]
+
+
+def channel_message(i):
+    e = html.escape
+    button = {"tool": "Try it", "skill": "View"}.get(i.get("type"), "Read")
+    return dict(chat_id=CHANNEL, parse_mode="HTML", text=f"<b>{e(i['title'], quote=False)}</b>\n\n<blockquote>{e(i.get('desc_en', ''), quote=False)}</blockquote>",
+                reply_markup=json.dumps({"inline_keyboard": [[{"text": button, "url": i["url"]}]]}))
+
+
+def post(items, token):
+    """Posts each find and marks it, so a failed post is tried again by the next run. Returns how many went out."""
+    sent = 0
+    for i in items:
+        try:
+            req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=urllib.parse.urlencode(channel_message(i)).encode())
+            with urllib.request.urlopen(req, timeout=15) as r:
+                ans = json.loads(r.read().decode("utf-8", "replace"))
+        except Exception as ex:
+            log("post failed:", type(ex).__name__)                     # never the exception text: it contains the URL with the token
+            continue
+        if ans.get("ok"):
+            i["posted"], i["tg_message_id"], sent = date.today().isoformat(), ans["result"]["message_id"], sent + 1
+    return sent
+
+
 def selftest():
     assert norm("https://www.A.com/x/?utm_source=q&b=1#z") == "a.com/x?b=1"
     rss = '<rss><channel><item><title>A &amp;amp; B</title><link>https://a.com/1</link><pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate><description>&lt;p&gt;Hi&lt;/p&gt;</description></item></channel></rss>'
@@ -326,6 +360,11 @@ def selftest():
     pick = dict(n=1, title="B", type="tool", tag="tools", desc_ru="р", desc_en="e", score=8)
     got = to_items(dict(picks=[pick, pick, dict(pick, n=9)]), [c])
     assert len(got) == 1 and got[0]["url"] == c["url"] and got[0]["priority"] == 1
+    t = date.today().isoformat()
+    new = dict(got[0], added=max(t, POST_SINCE), score=7)
+    assert to_post([new]) == [new] and not to_post([dict(new, score=6)]) and not to_post([dict(new, posted=t)])
+    assert not to_post([dict(new, added="2026-12-01")]) and not to_post([dict(new, source=None)])
+    assert "<b>B</b>" in channel_message(new)["text"] and "Try it" in channel_message(new)["reply_markup"]
     st = dict(seen={"old": dict(d="2020-01-01", s="github"), "page": dict(d="2020-01-01", s="framer")})
     remember(st, [c])
     assert set(st["seen"]) == {"page", key(c["url"])}
@@ -364,6 +403,10 @@ def main():
         return None
     remember(state, cands)
     db["items"] = sorted(db["items"] + items, key=lambda x: x.get("date", ""), reverse=True)
+    token = os.environ.get("RADAR_BOT_TOKEN", "").strip()
+    queue = to_post(db["items"])
+    if queue:
+        log(f"posted {post(queue, token)} of {len(queue)}" if token else f"{len(queue)} to post, but RADAR_BOT_TOKEN is not set")
     stats["runs"] = (stats["runs"] + [dict(date=date.today().isoformat(), candidates=len(cands), finds=[i["source"] for i in items], per_source={k: v for k, v in per.items() if v},
                                            failed=sorted(failed), **meta)])[-120:]
     save(DB, db)

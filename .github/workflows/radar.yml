@@ -1,7 +1,8 @@
 name: Radar Agent
 
 # Daily: a script collects candidates, the model picks 0 to 3 of them, the finds go to radar-db.json.
-# Nothing is posted from here. The owner's weekly run chooses at most three and posts those.
+# Finds scored 7 or more go to the Telegram channel the same day (secret RADAR_BOT_TOKEN).
+# The owner's weekly run still chooses at most three for "Попробовать" and does not post them again.
 on:
   schedule:
     - cron: '30 3 * * *'
@@ -42,6 +43,7 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_BOT_TOKEN: ${{ secrets.RADAR_BOT_TOKEN }}
           NO_WRITE: ${{ github.event_name == 'workflow_dispatch' && !inputs.write }}
         run: |
           if [ "$NO_WRITE" = "true" ]; then python3 -I agents/radar/radar.py --no-write; else python3 -I agents/radar/radar.py; fi
