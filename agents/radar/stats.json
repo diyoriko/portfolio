@@ -176,6 +176,37 @@
       "cost_usd": 0.043,
       "turns": 4,
       "seconds": 13
+    },
+    {
+      "date": "2026-12-14",
+      "candidates": 52,
+      "finds": [
+        "supernova",
+        "figma-releases",
+        "supernova"
+      ],
+      "per_source": {
+        "figma-releases": 2,
+        "claude-code": 2,
+        "smashing": 1,
+        "uxdesign": 10,
+        "css-tricks": 3,
+        "sidebar": 3,
+        "heydesigner": 3,
+        "nngroup": 2,
+        "codrops": 3,
+        "chrome-dev": 1,
+        "producthunt-design": 1,
+        "lottiefiles": 1,
+        "claude-resources": 7,
+        "supernova": 3,
+        "github": 9,
+        "hn": 1
+      },
+      "failed": [],
+      "cost_usd": 0.083,
+      "turns": 6,
+      "seconds": 17
     }
   ]
 }
