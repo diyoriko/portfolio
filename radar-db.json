@@ -40,6 +40,30 @@
       "brand×ai": {
         "en": "brand × ai",
         "ru": "бренд × ИИ"
+      },
+      "ai news": {
+        "en": "AI News",
+        "ru": "новости AI"
+      },
+      "kids×edtech": {
+        "en": "Kids & EdTech",
+        "ru": "дети и EdTech"
+      },
+      "parents×retention": {
+        "en": "Parents & Retention",
+        "ru": "родители и ретеншн"
+      },
+      "i18n×rtl": {
+        "en": "Localization & RTL",
+        "ru": "локализация и RTL"
+      },
+      "react handoff": {
+        "en": "React Handoff",
+        "ru": "handoff в React"
+      },
+      "design qa": {
+        "en": "Design QA",
+        "ru": "дизайн-QA"
       }
     },
     "types": {
@@ -77,6 +101,21 @@
   },
   "items": [
     {
+      "title": "9 updates that change how you work with the Figma agent",
+      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+      "type": "article",
+      "tag": "figma×ai",
+      "desc_ru": "Агент Figma помнит правила дизайн-системы в файле, реагирует на @Figma в комментариях и принимает skills из Claude Code.",
+      "desc_en": "The Figma agent keeps design-system rules per file, acts on @Figma comments and imports skills from Claude Code.",
+      "date": "2026-12-15",
+      "priority": 1,
+      "score": 8,
+      "source": "figma-blog",
+      "added": "2026-12-15",
+      "posted": "2026-12-15",
+      "tg_message_id": 870
+    },
+    {
       "title": "Keeping Claude Code skills in sync with your design system (Supernova)",
       "url": "https://www.supernova.io/blog/claude-code-skills-design-system",
       "type": "article",
@@ -103,6 +142,36 @@
       "score": 6,
       "source": "supernova",
       "added": "2026-12-14"
+    },
+    {
+      "title": "Workflow lab: from existing code to editable designs with Figma MCP",
+      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "type": "article",
+      "tag": "design + code",
+      "desc_ru": "Пошагово: перенести экраны живого приложения в Figma через MCP, переработать онбординг по комментариям и отдать обратно в код.",
+      "desc_en": "Steps to pull live app screens into Figma via MCP, redesign onboarding from comments and hand it back to code.",
+      "date": "2026-12-14",
+      "priority": 2,
+      "score": 7,
+      "source": "figma-blog",
+      "added": "2026-12-15",
+      "posted": "2026-12-15",
+      "tg_message_id": 871
+    },
+    {
+      "title": "Introducing GPT-6.3 Astra (OpenAI flagship model)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "type": "article",
+      "tag": "ai news",
+      "desc_ru": "Новая флагманская модель OpenAI доступна в Codex и API, лучше делает фронтенд и следует конвенциям проекта.",
+      "desc_en": "OpenAI's new flagship model is in Codex and the API, with better frontend output and closer adherence to project conventions.",
+      "date": "2026-12-11",
+      "priority": 2,
+      "score": 7,
+      "source": "openai-news",
+      "added": "2026-12-15",
+      "posted": "2026-12-15",
+      "tg_message_id": 872
     },
     {
       "title": "Figma release: agent builds prototypes; Codex and Cursor edit them via MCP",
