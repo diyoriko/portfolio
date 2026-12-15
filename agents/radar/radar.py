@@ -6,7 +6,7 @@
     python3 -I agents/radar/radar.py --no-write collect and judge, nothing written
     python3 -I agents/radar/radar.py --selftest
 
-Runs once a day in GitHub Actions. Every find scored POST_MIN or more goes to the Telegram channel the same day,
+Runs once a day in GitHub Actions. Every find scored POST_MIN or more (AI news: NEWS_POST_MIN) goes to the Telegram channel the same day,
 when RADAR_BOT_TOKEN is set. The owner's weekly run still picks at most three finds for "Попробовать" and does not post them again.
 The model gets a numbered list and answers with numbers, so it cannot add a link that the script did not collect.
 Exit 1 when fewer than 60% of the sources answered or the model gave no valid answer: the run is red and healthchecks.io gets no ping.
@@ -34,11 +34,21 @@ MODEL, MAX_USD, MAX_TURNS, TIMEOUT_S = "claude-sonnet-5-5", "1.50", "12", 900
 WINDOW_DAYS = 4          # a feed item is new for four days, so one failed run loses nothing; state.json drops repeats
 KEEP_DAYS = 150          # how long state.json remembers what was shown
 MAX_CANDIDATES = 60
-MAX_PICKS = 3
+MAX_PICKS = 4            # up to 3 work finds plus 1 AI product news
 POST_MIN = 7             # finds scored this or more go to the channel on the day they are found (about one a day)
 POST_SINCE = "2026-12-12"  # older finds are never posted: no burst of the backlog on the first run
 POST_RETRY_DAYS = 3      # a find whose post failed is tried again by the next runs for this many days
 CHANNEL = "@diyoriko_radar"
+NEWS_TAG = "ai news"     # launches of AI products and models: judged on their own scale in prompt.md
+NEWS_POST_MIN = 7        # news scored this or more go to the channel; tune it apart from POST_MIN
+TAGS = {                 # tag: (English label, Russian label); new tags are added to _meta in radar-db.json for the site
+    "figma×ai": ("Figma × AI", "Figma × AI"), "design + code": ("Design Engineering", "дизайн + код"), "skills": ("Skills & Plugins", "скиллы и плагины"),
+    "tools": ("Tools", "инструменты"), "design systems": ("Design Systems", "дизайн-системы"), "process": ("Process", "процесс"),
+    "a11y×ai": ("Accessibility × AI", "доступность × AI"), "motion×ai": ("Motion × AI", "анимация × AI"), "3d×ai": ("3D + AI", "3D + ИИ"),
+    "brand×ai": ("brand × ai", "бренд × ИИ"), NEWS_TAG: ("AI News", "новости AI"), "kids×edtech": ("Kids & EdTech", "дети и EdTech"),
+    "parents×retention": ("Parents & Retention", "родители и ретеншн"), "i18n×rtl": ("Localization & RTL", "локализация и RTL"),
+    "react handoff": ("React Handoff", "handoff в React"), "design qa": ("Design QA", "дизайн-QA"),
+}
 
 FEEDS = {
     "figma-blog": "https://www.figma.com/blog/feed/atom.xml",
@@ -60,6 +70,11 @@ FEEDS = {
     "automattic": "https://automattic.design/feed/",
     "webaim": "https://webaim.org/blog/feed",
     "chrome-dev": "https://developer.chrome.com/static/blog/feed.xml",
+    "openai-news": "https://openai.com/news/rss.xml",
+    "google-ai": "https://blog.google/technology/ai/rss/",
+    "mui": "https://github.com/mui/material-ui/releases.atom",
+    "playwright": "https://github.com/microsoft/playwright/releases.atom",
+    "edsurge": "https://www.edsurge.com/articles_rss",
     "producthunt-design": "https://www.producthunt.com/feed?category=design-tools",
 }
 # Pages without a feed: a link that was not on the page before is a new post.
@@ -69,15 +84,19 @@ PAGES = {
     "design-patterns": ("https://smart-interface-design-patterns.com/articles/", r"/articles/[a-z0-9-]{6,}/?"),
     "claude-resources": ("https://claude.com/blog", r"/(?:blog|resources/articles)/[a-z0-9-]{6,}"),
     "supernova": ("https://www.supernova.io/blog", r"/blog/[a-z0-9-]{8,}"),
+    "anthropic-news": ("https://www.anthropic.com/news", r"/news/[a-z0-9-]{6,}"),
 }
 GITHUB_QUERIES = [
     "claude skill design", "claude skill figma", "claude skill frontend", "agent skill ui", "claude code plugin",
     "figma mcp", "figma plugin ai", "design tokens", "design system ai", "animation skill", "accessibility agent",
+    "edtech", "kids learning app", "gamification learning", "visual regression", "screenshot diff", "design review agent", "react i18n rtl",
 ]
 GITHUB_DAYS, GITHUB_MIN_STARS = 120, 100
-HN_QUERIES = ["figma", "design system", "claude skill", "claude code", "design tokens"]
+HN_QUERIES = ["figma", "design system", "claude skill", "claude code", "design tokens", "anthropic", "openai", "edtech", "onboarding"]
 RELEVANT = re.compile(r"figma|design|\bux\b|\bui\b|front.?end|css|tailwind|shadcn|token|claude|cursor|\bmcp\b|prototyp|a11y|accessib|motion|animat|"
-                      r"interface|component|storybook|typograph|\bskills?\b|agent|lottie|rive|framer|webflow", re.I)
+                      r"interface|component|storybook|typograph|\bskills?\b|agent|lottie|rive|framer|webflow|"
+                      r"anthropic|openai|gemini|\bgpt|codex|child|\bkids?\b|parent|edtech|learn|lesson|gamif|retention|onboard|subscription|paywall|churn|"
+                      r"i18n|locali[sz]|\brtl\b|\bmui\b|regression|screenshot|playwright", re.I)
 
 SCHEMA = {"type": "object", "additionalProperties": False, "required": ["picks", "note"], "properties": {
     "note": {"type": "string", "maxLength": 300},
@@ -86,7 +105,7 @@ SCHEMA = {"type": "object", "additionalProperties": False, "required": ["picks",
         "required": ["n", "title", "type", "tag", "desc_ru", "desc_en", "score"],
         "properties": {"n": {"type": "integer"}, "title": {"type": "string", "maxLength": 100},
                        "type": {"enum": ["article", "tool", "skill", "research", "talk"]},
-                       "tag": {"enum": ["figma×ai", "design + code", "skills", "tools", "design systems", "process", "a11y×ai", "motion×ai", "3d×ai", "brand×ai"]},
+                       "tag": {"enum": list(TAGS)},
                        "desc_ru": {"type": "string", "maxLength": 160}, "desc_en": {"type": "string", "maxLength": 160},
                        "score": {"type": "integer", "minimum": 1, "maximum": 10}}}}}}
 
@@ -240,7 +259,7 @@ def collect(db, state):
                 got[fut[f]] = f.result()
             except Exception as e:
                 failed[fut[f]] = f"{type(e).__name__}: {str(e)[:80]}"
-    strict = {"nngroup", "codrops", "css-tricks", "sidebar", "heydesigner", "hn", "producthunt-design", "chrome-dev", "comeau"}     # broad sources: only what touches the topic
+    strict = {"nngroup", "codrops", "css-tricks", "sidebar", "heydesigner", "hn", "producthunt-design", "chrome-dev", "comeau", "edsurge"}     # broad sources: only what touches the topic
     per, used = {}, set()
     for n in jobs:
         rows = []
@@ -320,9 +339,10 @@ def remember(state, cands):
 
 
 def to_post(items):
-    """Finds that go to the channel now: scored POST_MIN or more, not posted yet, found in the last POST_RETRY_DAYS days."""
+    """Finds that go to the channel now: scored POST_MIN (news: NEWS_POST_MIN) or more, not posted yet, found in the last POST_RETRY_DAYS days."""
     cut = max(POST_SINCE, (date.today() - timedelta(days=POST_RETRY_DAYS)).isoformat())
-    return [i for i in items if (i.get("score") or 0) >= POST_MIN and not i.get("posted") and i.get("source") and (i.get("added") or "") >= cut]
+    least = lambda i: NEWS_POST_MIN if i.get("tag") == NEWS_TAG else POST_MIN
+    return [i for i in items if (i.get("score") or 0) >= least(i) and not i.get("posted") and i.get("source") and (i.get("added") or "") >= cut]
 
 
 def channel_message(i):
@@ -364,6 +384,10 @@ def selftest():
     new = dict(got[0], added=max(t, POST_SINCE), score=7)
     assert to_post([new]) == [new] and not to_post([dict(new, score=6)]) and not to_post([dict(new, posted=t)])
     assert not to_post([dict(new, added="2026-12-01")]) and not to_post([dict(new, source=None)])
+    news = dict(new, tag=NEWS_TAG, score=NEWS_POST_MIN)
+    assert to_post([news]) == [news] and not to_post([dict(news, score=NEWS_POST_MIN - 1)])
+    assert SCHEMA["properties"]["picks"]["items"]["properties"]["tag"]["enum"] == list(TAGS) and NEWS_TAG in TAGS
+    assert all(RELEVANT.search(w) for w in ("Kids reading app", "Parent dashboard", "RTL layout", "Anthropic launches", "MUI v8"))
     assert "<b>B</b>" in channel_message(new)["text"] and "Try it" in channel_message(new)["reply_markup"]
     st = dict(seen={"old": dict(d="2020-01-01", s="github"), "page": dict(d="2020-01-01", s="framer")})
     remember(st, [c])
@@ -409,6 +433,9 @@ def main():
         log(f"posted {post(queue, token)} of {len(queue)}" if token else f"{len(queue)} to post, but RADAR_BOT_TOKEN is not set")
     stats["runs"] = (stats["runs"] + [dict(date=date.today().isoformat(), candidates=len(cands), finds=[i["source"] for i in items], per_source={k: v for k, v in per.items() if v},
                                            failed=sorted(failed), **meta)])[-120:]
+    labels = db.setdefault("_meta", {}).setdefault("tags", {})
+    for t, (en, ru) in TAGS.items():
+        labels.setdefault(t, dict(en=en, ru=ru))
     save(DB, db)
     save(STATE, state)
     save(STATS, stats)
