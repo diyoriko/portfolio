@@ -101,6 +101,47 @@
   },
   "items": [
     {
+      "title": "CSS Design Tokens: W3C DTCG JSON to multi-theme CSS (Supernova)",
+      "url": "https://www.supernova.io/blog/design-system-json-css-tokens",
+      "type": "article",
+      "tag": "design systems",
+      "desc_ru": "Пошаговая схема: DTCG 2025.10 JSON в многотемные CSS-переменные и проверка в CI на удалённые токены.",
+      "desc_en": "A stepwise method from DTCG 2025.10 JSON to multi-theme CSS variables, with a CI check for removed or unresolved tokens.",
+      "date": "2026-12-17",
+      "priority": 2,
+      "score": 6,
+      "source": "supernova",
+      "added": "2026-12-17"
+    },
+    {
+      "title": "How the Claude Code team uses Artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "type": "article",
+      "tag": "process",
+      "desc_ru": "Шаблоны артефактов: листы решений и очередь ревью с состояниями до и после, которые можно превратить в skill.",
+      "desc_en": "Artifact patterns such as decision sheets and before/after review queues that you can turn into a reusable skill.",
+      "date": "2026-12-17",
+      "priority": 2,
+      "score": 5,
+      "source": "claude-resources",
+      "added": "2026-12-17"
+    },
+    {
+      "title": "Figma: more ways to manage design system guidelines (editor, agent, MCP)",
+      "url": "https://www.figma.com/release-notes/?title=more-ways-to-manage-guidelines",
+      "type": "tool",
+      "tag": "figma×ai",
+      "desc_ru": "Гайдлайны дизайн-системы можно править в Figma, через агента или массово через MCP и публиковать вместе с библиотекой.",
+      "desc_en": "Edit design system guidelines in Figma, via the agent or in bulk over MCP, and publish them with the library for agents.",
+      "date": "2026-12-16",
+      "priority": 2,
+      "score": 7,
+      "source": "figma-releases",
+      "added": "2026-12-17",
+      "posted": "2026-12-17",
+      "tg_message_id": 873
+    },
+    {
       "title": "9 updates that change how you work with the Figma agent",
       "url": "https://www.figma.com/blog/9-figma-agent-updates/",
       "type": "article",

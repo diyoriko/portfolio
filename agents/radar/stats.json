@@ -257,6 +257,36 @@
       "cost_usd": 0.052,
       "turns": 5,
       "seconds": 20
+    },
+    {
+      "date": "2026-12-17",
+      "candidates": 38,
+      "finds": [
+        "figma-releases",
+        "supernova",
+        "claude-resources"
+      ],
+      "per_source": {
+        "figma-releases": 2,
+        "claude-code": 3,
+        "uxdesign": 2,
+        "css-tricks": 1,
+        "sidebar": 3,
+        "heydesigner": 1,
+        "webflow": 1,
+        "openai-news": 2,
+        "google-ai": 1,
+        "producthunt-design": 1,
+        "claude-resources": 9,
+        "supernova": 4,
+        "anthropic-news": 1,
+        "github": 3,
+        "hn": 4
+      },
+      "failed": [],
+      "cost_usd": 0.089,
+      "turns": 6,
+      "seconds": 25
     }
   ]
 }
