@@ -101,6 +101,19 @@
   },
   "items": [
     {
+      "title": "Claude desktop quick write: dictation in almost any app, 60 languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "type": "article",
+      "tag": "ai news",
+      "desc_ru": "В десктопном Claude можно диктовать текст в любом приложении на 60 языках, а голосовой режим работает и в Claude Code.",
+      "desc_en": "Dictate into almost any app with Claude desktop in 60 languages, and use voice conversations in Claude Code.",
+      "date": "2026-12-18",
+      "priority": 2,
+      "score": 5,
+      "source": "claude-resources",
+      "added": "2026-12-18"
+    },
+    {
       "title": "CSS Design Tokens: W3C DTCG JSON to multi-theme CSS (Supernova)",
       "url": "https://www.supernova.io/blog/design-system-json-css-tokens",
       "type": "article",
@@ -125,6 +138,32 @@
       "score": 5,
       "source": "claude-resources",
       "added": "2026-12-17"
+    },
+    {
+      "title": "Figma Specs updates: code layers, videos, @mentions, Cmd+F, PDF export",
+      "url": "https://www.figma.com/release-notes/?title=figma-specs-updates",
+      "type": "tool",
+      "tag": "react handoff",
+      "desc_ru": "В Figma Specs можно добавлять code layers, видео и ссылки на макеты, чтобы объяснить React-разработчикам поведение экрана.",
+      "desc_en": "Add code layers, videos and Figma links to a Spec so React developers see how a screen should behave.",
+      "date": "2026-12-17",
+      "priority": 2,
+      "score": 6,
+      "source": "figma-releases",
+      "added": "2026-12-18"
+    },
+    {
+      "title": "The Accessibility Debt Of Vibe Coding (Smashing Magazine)",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "type": "article",
+      "tag": "a11y×ai",
+      "desc_ru": "Правила для проекта и линтер jsx-a11y помогают не пускать в код недоступные паттерны от AI; автопроверки ловят лишь около 40%.",
+      "desc_en": "Project rules and jsx-a11y linting keep AI-written code accessible, but automated checks catch only about 40% of issues.",
+      "date": "2026-12-17",
+      "priority": 2,
+      "score": 5,
+      "source": "smashing",
+      "added": "2026-12-18"
     },
     {
       "title": "Figma: more ways to manage design system guidelines (editor, agent, MCP)",

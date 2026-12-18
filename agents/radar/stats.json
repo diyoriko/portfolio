@@ -287,6 +287,37 @@
       "cost_usd": 0.089,
       "turns": 6,
       "seconds": 25
+    },
+    {
+      "date": "2026-12-18",
+      "candidates": 29,
+      "finds": [
+        "figma-releases",
+        "smashing",
+        "claude-resources"
+      ],
+      "per_source": {
+        "figma-blog": 1,
+        "figma-releases": 2,
+        "claude-code": 1,
+        "smashing": 1,
+        "uxdesign": 2,
+        "sidebar": 1,
+        "webflow": 2,
+        "codrops": 2,
+        "chrome-dev": 1,
+        "openai-news": 1,
+        "google-ai": 3,
+        "playwright": 1,
+        "producthunt-design": 1,
+        "claude-resources": 5,
+        "github": 3,
+        "hn": 2
+      },
+      "failed": [],
+      "cost_usd": 0.069,
+      "turns": 6,
+      "seconds": 19
     }
   ]
 }
