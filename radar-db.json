@@ -114,6 +114,34 @@
       "added": "2026-12-18"
     },
     {
+      "title": "Claude Code v2.1.353: skills from MCP servers GA, new hook controls",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "type": "tool",
+      "tag": "skills",
+      "desc_ru": "Skills можно подключать с MCP-серверов, а SubagentStop и mcp_tool хуки теперь умеют блокировать действия.",
+      "desc_en": "Skills now load from MCP servers, and SubagentStop and mcp_tool hooks can block actions, with onFailure to override.",
+      "date": "2026-12-18",
+      "priority": 2,
+      "score": 7,
+      "source": "claude-code",
+      "added": "2026-12-19",
+      "posted": "2026-12-19",
+      "tg_message_id": 874
+    },
+    {
+      "title": "OpenAI GPT-Live-1.2: voice model with full-duplex video, in ChatGPT and API",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "type": "article",
+      "tag": "ai news",
+      "desc_ru": "Новая голосовая модель OpenAI видит экран и видео во время разговора и доступна в API с 40 голосами.",
+      "desc_en": "OpenAI's new voice model sees shared video and screen while talking, and is in the API with 40 voices.",
+      "date": "2026-12-18",
+      "priority": 2,
+      "score": 5,
+      "source": "openai-news",
+      "added": "2026-12-19"
+    },
+    {
       "title": "CSS Design Tokens: W3C DTCG JSON to multi-theme CSS (Supernova)",
       "url": "https://www.supernova.io/blog/design-system-json-css-tokens",
       "type": "article",
