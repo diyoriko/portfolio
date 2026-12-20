@@ -297,6 +297,22 @@
       "tg_message_id": 868
     },
     {
+      "title": "web-agent-testers: Claude Code plugin where AI testers walk a site and save Playwright tests",
+      "url": "https://github.com/pierridotite/web-agent-testers",
+      "type": "tool",
+      "tag": "design qa",
+      "desc_ru": "Запускаете /web-agent-testers:test-site на сборке: проверка тач-зон, контраста, зума 200% и reduced-motion, каждый путь — Playwright-тест.",
+      "desc_en": "Run test-site on a build to check tap targets, contrast, 200% zoom and reduced motion; each path becomes a Playwright test.",
+      "date": "2026-12-09",
+      "priority": 2,
+      "score": 7,
+      "source": "github",
+      "added": "2026-12-20",
+      "stars": 204,
+      "posted": "2026-12-20",
+      "tg_message_id": 875
+    },
+    {
       "title": "How To Make Your Design System Documentation AI-Ready (Smashing, ~1,000 agent runs)",
       "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
       "type": "research",
@@ -533,6 +549,20 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-11-24"
+    },
+    {
+      "title": "Tone UI (tonenote): MIT design system with DTCG tokens, Figma variables and a Claude Code skill",
+      "url": "https://github.com/realchendahuang/tonenote",
+      "type": "tool",
+      "tag": "design systems",
+      "desc_ru": "Готовые DTCG-токены, figma-variables.json и skill с офлайн-аудитом кода: можно подсмотреть структуру для своей системы.",
+      "desc_en": "Ships DTCG tokens, figma-variables.json and an agent skill with an offline code audit, a reference for your own system.",
+      "date": "2026-11-22",
+      "priority": 2,
+      "score": 6,
+      "source": "github",
+      "added": "2026-12-20",
+      "stars": 339
     },
     {
       "title": "Workflow Lab: Turning Context into a Plan with Specs and the Figma Agent",
