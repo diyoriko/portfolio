@@ -194,6 +194,19 @@
       "added": "2026-12-18"
     },
     {
+      "title": "Elyx: design tool that stores screens as files in your Git repo, with a CLI for Claude Code",
+      "url": "https://www.producthunt.com/products/elyx-2",
+      "type": "tool",
+      "tag": "design + code",
+      "desc_ru": "Можно хранить экраны как читаемые .elyx-файлы рядом с кодом и править их вручную или через Claude Code по CLI.",
+      "desc_en": "Keep screens as readable .elyx files beside your code and edit them by hand or through Claude Code via the CLI.",
+      "date": "2026-12-17",
+      "priority": 2,
+      "score": 5,
+      "source": "producthunt-design",
+      "added": "2026-12-21"
+    },
+    {
       "title": "Figma: more ways to manage design system guidelines (editor, agent, MCP)",
       "url": "https://www.figma.com/release-notes/?title=more-ways-to-manage-guidelines",
       "type": "tool",

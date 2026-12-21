@@ -363,6 +363,25 @@
       "cost_usd": 0.047,
       "turns": 4,
       "seconds": 12
+    },
+    {
+      "date": "2026-12-21",
+      "candidates": 26,
+      "finds": [
+        "producthunt-design"
+      ],
+      "per_source": {
+        "uxdesign": 3,
+        "sidebar": 2,
+        "heydesigner": 1,
+        "producthunt-design": 2,
+        "github": 9,
+        "hn": 9
+      },
+      "failed": [],
+      "cost_usd": 0.05,
+      "turns": 5,
+      "seconds": 12
     }
   ]
 }
