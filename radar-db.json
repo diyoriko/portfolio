@@ -101,6 +101,21 @@
   },
   "items": [
     {
+      "title": "Claude Code v2.1.354: Opus 5.6 and Sonnet 5.6 become the default models",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "type": "article",
+      "tag": "ai news",
+      "desc_ru": "Claude Code теперь по умолчанию использует Opus 5.6 и Sonnet 5.6 с контекстом 1M; усилие стартует со среднего, меняется через /effort.",
+      "desc_en": "Claude Code now defaults to Opus 5.6 and Sonnet 5.6 with 1M context; effort starts at medium and is set with /effort.",
+      "date": "2026-12-21",
+      "priority": 1,
+      "score": 9,
+      "source": "claude-code",
+      "added": "2026-12-22",
+      "posted": "2026-12-22",
+      "tg_message_id": 876
+    },
+    {
       "title": "Claude desktop quick write: dictation in almost any app, 60 languages",
       "url": "https://claude.com/resources/articles/talk-instead-of-type",
       "type": "article",

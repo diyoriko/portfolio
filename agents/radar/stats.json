@@ -382,6 +382,31 @@
       "cost_usd": 0.05,
       "turns": 5,
       "seconds": 12
+    },
+    {
+      "date": "2026-12-22",
+      "candidates": 31,
+      "finds": [
+        "claude-code"
+      ],
+      "per_source": {
+        "claude-code": 2,
+        "uxdesign": 3,
+        "sidebar": 3,
+        "heydesigner": 1,
+        "codrops": 1,
+        "openai-news": 5,
+        "google-ai": 1,
+        "producthunt-design": 3,
+        "claude-resources": 1,
+        "anthropic-news": 2,
+        "github": 1,
+        "hn": 8
+      },
+      "failed": [],
+      "cost_usd": 0.059,
+      "turns": 5,
+      "seconds": 17
     }
   ]
 }
