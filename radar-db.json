@@ -101,6 +101,32 @@
   },
   "items": [
     {
+      "title": "Composable Design Systems: React Component APIs and MCP (Supernova)",
+      "url": "https://www.supernova.io/blog/composable-component-apis-design-systems",
+      "type": "article",
+      "tag": "react handoff",
+      "desc_ru": "Можно разбить диалоги и селекты на compound-компоненты и отдать контракты через MCP: в тесте автора 12 из 12 против 3 из 12.",
+      "desc_en": "Split dialogs and selects into compound parts and serve contracts via MCP: 12 of 12 correct in the author's test vs 3 of 12.",
+      "date": "2026-12-23",
+      "priority": 2,
+      "score": 6,
+      "source": "supernova",
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Design System Checklist for Figma and MCP (Supernova)",
+      "url": "https://www.supernova.io/blog/how-to-build-agent-ready-design-system-checklist",
+      "type": "article",
+      "tag": "design systems",
+      "desc_ru": "Пятислойный чек-лист с проверками: DTCG-токены с описаниями, типы props, @deprecated, AGENTS.md и MCP для агентов.",
+      "desc_en": "A five-layer pass/fail checklist: DTCG tokens with descriptions, typed props, @deprecated tags, AGENTS.md and MCP for agents.",
+      "date": "2026-12-23",
+      "priority": 2,
+      "score": 5,
+      "source": "supernova",
+      "added": "2026-12-23"
+    },
+    {
       "title": "Claude Code v2.1.354: Opus 5.6 and Sonnet 5.6 become the default models",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "type": "article",

@@ -407,6 +407,33 @@
       "cost_usd": 0.059,
       "turns": 5,
       "seconds": 17
+    },
+    {
+      "date": "2026-12-23",
+      "candidates": 26,
+      "finds": [
+        "supernova",
+        "supernova"
+      ],
+      "per_source": {
+        "claude-code": 2,
+        "smashing": 1,
+        "uxdesign": 3,
+        "sidebar": 2,
+        "openai-news": 3,
+        "edsurge": 1,
+        "producthunt-design": 2,
+        "design-patterns": 1,
+        "supernova": 2,
+        "github": 4,
+        "hn": 5
+      },
+      "failed": [
+        "css-tricks"
+      ],
+      "cost_usd": 0.06,
+      "turns": 5,
+      "seconds": 15
     }
   ]
 }
