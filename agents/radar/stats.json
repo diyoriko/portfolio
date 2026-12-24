@@ -434,6 +434,30 @@
       "cost_usd": 0.06,
       "turns": 5,
       "seconds": 15
+    },
+    {
+      "date": "2026-12-24",
+      "candidates": 21,
+      "finds": [
+        "producthunt-design"
+      ],
+      "per_source": {
+        "claude-code": 1,
+        "tokens-studio": 1,
+        "uxdesign": 2,
+        "css-tricks": 1,
+        "sidebar": 3,
+        "heydesigner": 1,
+        "codrops": 1,
+        "openai-news": 2,
+        "producthunt-design": 1,
+        "github": 3,
+        "hn": 5
+      },
+      "failed": [],
+      "cost_usd": 0.052,
+      "turns": 4,
+      "seconds": 12
     }
   ]
 }

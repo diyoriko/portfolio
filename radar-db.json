@@ -127,6 +127,19 @@
       "added": "2026-12-23"
     },
     {
+      "title": "21st: saved design taste for Claude Code, Codex and Cursor agents",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "type": "tool",
+      "tag": "design + code",
+      "desc_ru": "Сохраняйте примеры интерфейсов с заметками, и агент в Claude Code будет учитывать их при создании прототипов.",
+      "desc_en": "Save UI references with short notes and the coding agent reads them as shared team taste when building prototypes.",
+      "date": "2026-12-23",
+      "priority": 2,
+      "score": 5,
+      "source": "producthunt-design",
+      "added": "2026-12-24"
+    },
+    {
       "title": "Claude Code v2.1.354: Opus 5.6 and Sonnet 5.6 become the default models",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "type": "article",
