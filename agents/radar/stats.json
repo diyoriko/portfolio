@@ -458,6 +458,20 @@
       "cost_usd": 0.052,
       "turns": 4,
       "seconds": 12
+    },
+    {
+      "date": "2026-12-25",
+      "candidates": 9,
+      "finds": [],
+      "per_source": {
+        "uxdesign": 2,
+        "github": 2,
+        "hn": 5
+      },
+      "failed": [],
+      "cost_usd": 0.028,
+      "turns": 2,
+      "seconds": 2
     }
   ]
 }
