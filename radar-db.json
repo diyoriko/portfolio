@@ -101,6 +101,21 @@
   },
   "items": [
     {
+      "title": "Google Stitch Skills: 16 open-source skills for Stitch in Claude Code",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "type": "skill",
+      "tag": "design + code",
+      "desc_ru": "Можно из Claude Code генерировать экраны в Stitch, превращать их в React-компоненты и вытягивать DESIGN.md из кода.",
+      "desc_en": "Generate Stitch screens from Claude Code, turn them into React components and extract DESIGN.md from existing code.",
+      "date": "2026-12-25",
+      "priority": 2,
+      "score": 7,
+      "source": "producthunt-design",
+      "added": "2026-12-26",
+      "posted": "2026-12-26",
+      "tg_message_id": 877
+    },
+    {
       "title": "Composable Design Systems: React Component APIs and MCP (Supernova)",
       "url": "https://www.supernova.io/blog/composable-component-apis-design-systems",
       "type": "article",
@@ -2197,6 +2212,20 @@
       "has_demo": true,
       "expanded_window": false,
       "added": "2026-10-17"
+    },
+    {
+      "title": "claude-show-your-work: Claude Code plugin for visual QA with Playwright recordings",
+      "url": "https://github.com/iamumeransari/claude-show-your-work",
+      "type": "tool",
+      "tag": "design qa",
+      "desc_ru": "Claude Code записывает прогон в Playwright и показывает в терминале сравнение до/после, удобно для сверки экранов с макетом.",
+      "desc_en": "Claude Code records Playwright runs and plays before/after comparisons in the terminal, useful for checking builds against designs.",
+      "date": "2026-10-08",
+      "priority": 2,
+      "score": 6,
+      "source": "github",
+      "added": "2026-12-26",
+      "stars": 356
     },
     {
       "title": "Creative Intelligence 2026 — Contra Labs Survey of 150,000 Creatives",
