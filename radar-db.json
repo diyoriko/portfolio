@@ -3322,6 +3322,20 @@
       "added": "2026-09-19"
     },
     {
+      "title": "no-slop-design: Claude Code skill with DTCG tokens, three-width build and crit",
+      "url": "https://github.com/agshinrajabov/no-slop-design",
+      "type": "skill",
+      "tag": "skills",
+      "desc_ru": "Skill для Claude Code берёт DTCG-токены, собирает прототип в трёх ширинах и проверяет его критикой; пример для своих skills.",
+      "desc_en": "A Claude Code skill that takes DTCG tokens, builds a prototype at three widths and reviews it, a model for your own skills.",
+      "date": "2026-09-03",
+      "priority": 2,
+      "score": 6,
+      "source": "github",
+      "added": "2026-12-27",
+      "stars": 129
+    },
+    {
       "title": "Open Design System Bench — AI-Readiness Score for Design Systems",
       "url": "https://christophhellmuth.com/open-design-system-bench/",
       "type": "tool",
