@@ -521,6 +521,28 @@
       "cost_usd": 0.031,
       "turns": 2,
       "seconds": 2
+    },
+    {
+      "date": "2026-12-29",
+      "candidates": 15,
+      "finds": [
+        "github",
+        "supernova"
+      ],
+      "per_source": {
+        "uxdesign": 2,
+        "google-ai": 1,
+        "producthunt-design": 2,
+        "supernova": 6,
+        "github": 1,
+        "hn": 3
+      },
+      "failed": [
+        "css-tricks"
+      ],
+      "cost_usd": 0.052,
+      "turns": 5,
+      "seconds": 14
     }
   ]
 }

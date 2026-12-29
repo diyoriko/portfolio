@@ -101,6 +101,21 @@
   },
   "items": [
     {
+      "title": "Claude Skills for Design System Work: seven skills tested on one public design system",
+      "url": "https://www.supernova.io/blog/claude-skills-design-system-work",
+      "type": "article",
+      "tag": "skills",
+      "desc_ru": "Семь открытых skills для аудита токенов, историй и ревью проверены на Wonder Blocks; видно, какие реально дают результат.",
+      "desc_en": "Seven open skills for token audit, stories and review were run on Wonder Blocks, showing which ones add value.",
+      "date": "2026-12-29",
+      "priority": 2,
+      "score": 7,
+      "source": "supernova",
+      "added": "2026-12-29",
+      "posted": "2026-12-29",
+      "tg_message_id": 878
+    },
+    {
       "title": "Google Stitch Skills: 16 open-source skills for Stitch in Claude Code",
       "url": "https://www.producthunt.com/products/stitch-by-google",
       "type": "skill",
@@ -1647,6 +1662,22 @@
       "has_demo": false,
       "expanded_window": true,
       "added": "2026-11-07"
+    },
+    {
+      "title": "Kashi: open-source RTL-first Persian design system with DTCG tokens, Figma kit and MCP server",
+      "url": "https://github.com/Sepantapouya/Kashi",
+      "type": "tool",
+      "tag": "i18n×rtl",
+      "desc_ru": "Можно взять RTL-линтеры, DTCG-токены и MCP-сервер Kashi как образец для правил RTL в своей системе и в Claude Code.",
+      "desc_en": "Use Kashi's RTL ESLint/Stylelint plugins, DTCG tokens and MCP server as a model for RTL checks in your own system.",
+      "date": "2026-10-26",
+      "priority": 2,
+      "score": 7,
+      "source": "github",
+      "added": "2026-12-29",
+      "stars": 102,
+      "posted": "2026-12-29",
+      "tg_message_id": 879
     },
     {
       "title": "elayadesign/ai-design-skills — Landing Page Design and Design-to-Motion Skills for AI Coding Agents",
