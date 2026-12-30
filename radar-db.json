@@ -116,6 +116,19 @@
       "tg_message_id": 878
     },
     {
+      "title": "Google: AI news from December 2026 (Nano Banana 3, Gemini Helium, Flow agent)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "type": "article",
+      "tag": "ai news",
+      "desc_ru": "Nano Banana 3 правит отдельные объекты и отдаёт слои с прозрачным фоном, а Gemini Helium удешевляет кодинг на 20–30%.",
+      "desc_en": "Nano Banana 3 edits single objects and outputs layers with transparency; Gemini Helium cuts live coding costs by 20–30%.",
+      "date": "2026-12-29",
+      "priority": 2,
+      "score": 6,
+      "source": "google-ai",
+      "added": "2026-12-30"
+    },
+    {
       "title": "Google Stitch Skills: 16 open-source skills for Stitch in Claude Code",
       "url": "https://www.producthunt.com/products/stitch-by-google",
       "type": "skill",
