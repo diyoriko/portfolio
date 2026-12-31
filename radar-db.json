@@ -2969,6 +2969,20 @@
       "stars": 1432
     },
     {
+      "title": "EditHere: drag UI elements on screenshots and send pixel-exact layout diffs to Claude Code",
+      "url": "https://github.com/Inginnng/EditHere",
+      "type": "tool",
+      "tag": "design qa",
+      "desc_ru": "Правьте собранный экран прямо на скриншоте и отправляйте в Claude Code JSON с границами и сдвигами в пикселях.",
+      "desc_en": "Mark up a built screen, then send bounds and pixel deltas to Claude Code as JSON (noncommercial license).",
+      "date": "2026-09-11",
+      "priority": 2,
+      "score": 6,
+      "source": "github",
+      "added": "2026-12-31",
+      "stars": 2344
+    },
+    {
       "title": "Anatomy of AI Input",
       "url": "https://ibelick.com/anatomy-ai-input",
       "type": "article",
