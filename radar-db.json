@@ -101,6 +101,33 @@
   },
   "items": [
     {
+      "title": "unslop-dashboard: Claude skill that restyles vibecoded dashboards",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "type": "skill",
+      "tag": "skills",
+      "desc_ru": "Можно поставить skill в Claude Code и прогнать им прототип кабинета родителя, чтобы выровнять отступы, цвет, шрифты и графики.",
+      "desc_en": "Install the skill in Claude Code and run it on a parents' area prototype to fix spacing, color, type and charts.",
+      "date": "2026-12-31",
+      "priority": 2,
+      "score": 6,
+      "source": "github",
+      "added": "2027-01-01",
+      "stars": 492
+    },
+    {
+      "title": "Skope: design reference library for AI agents over MCP",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "type": "tool",
+      "tag": "tools",
+      "desc_ru": "Можно подключить MCP-библиотеку референсов к Claude Code, чтобы агент искал примеры экранов и анимаций перед вёрсткой.",
+      "desc_en": "Connect the MCP reference library to Claude Code so the agent searches screen and motion examples before building UI.",
+      "date": "2026-12-31",
+      "priority": 2,
+      "score": 5,
+      "source": "producthunt-design",
+      "added": "2027-01-01"
+    },
+    {
       "title": "Claude Skills for Design System Work: seven skills tested on one public design system",
       "url": "https://www.supernova.io/blog/claude-skills-design-system-work",
       "type": "article",

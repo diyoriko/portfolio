@@ -578,6 +578,24 @@
       "cost_usd": 0.041,
       "turns": 3,
       "seconds": 12
+    },
+    {
+      "date": "2027-01-01",
+      "candidates": 12,
+      "finds": [
+        "github",
+        "producthunt-design"
+      ],
+      "per_source": {
+        "uxdesign": 1,
+        "producthunt-design": 1,
+        "github": 3,
+        "hn": 7
+      },
+      "failed": [],
+      "cost_usd": 0.042,
+      "turns": 4,
+      "seconds": 11
     }
   ]
 }
