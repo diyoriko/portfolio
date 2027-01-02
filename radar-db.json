@@ -128,6 +128,19 @@
       "added": "2027-01-01"
     },
     {
+      "title": "Pastry: native Mac design canvas with a local MCP server for Claude Code, Codex, Cursor",
+      "url": "https://www.producthunt.com/products/pastry-2",
+      "type": "tool",
+      "tag": "design + code",
+      "desc_ru": "Можно подключить Claude Code к локальному холсту через MCP и принимать или отклонять каждую правку агента; бета, 14 дней бесплатно.",
+      "desc_en": "Connect Claude Code to a local canvas over MCP and keep or dismiss each agent edit; beta, free for 14 days.",
+      "date": "2026-12-30",
+      "priority": 2,
+      "score": 5,
+      "source": "producthunt-design",
+      "added": "2027-01-02"
+    },
+    {
       "title": "Claude Skills for Design System Work: seven skills tested on one public design system",
       "url": "https://www.supernova.io/blog/claude-skills-design-system-work",
       "type": "article",

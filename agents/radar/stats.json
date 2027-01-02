@@ -596,6 +596,24 @@
       "cost_usd": 0.042,
       "turns": 4,
       "seconds": 11
+    },
+    {
+      "date": "2027-01-02",
+      "candidates": 8,
+      "finds": [
+        "producthunt-design"
+      ],
+      "per_source": {
+        "smashing": 1,
+        "uxdesign": 1,
+        "nngroup": 1,
+        "producthunt-design": 1,
+        "hn": 4
+      },
+      "failed": [],
+      "cost_usd": 0.037,
+      "turns": 3,
+      "seconds": 11
     }
   ]
 }
